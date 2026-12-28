@@ -1,3 +1,5 @@
+[![綿日 - 收藏每一點成長 | LittleMorrow - Every day, a little more](./assets/00-hero-banner.png)](https://littlemorrow.pages.dev/)
+
 # 綿日 LittleMorrow — 寶寶作息協作紀錄與台灣育兒工具指南
 
 綿日 LittleMorrow 是一款以溫馨莫蘭迪色系設計的寶寶日常作息協作紀錄 WebApp，專為台灣新手爸媽、長輩與主要照顧者打造。透過即時同步與直覺化操作，協助家庭成員共同記錄並掌握寶寶的每日成長節奏，減輕育兒資訊傳遞的負擔。
